@@ -1,0 +1,177 @@
+2025-12-04 15:32:00,780 - INFO - ============================================================
+2025-12-04 15:32:00,780 - INFO - 鸟类图片爬虫启动
+2025-12-04 15:32:00,780 - INFO - 目标: 7 种鸟类，每种150张
+2025-12-04 15:32:00,780 - INFO - 图片质量要求: 50KB - 10240KB
+2025-12-04 15:32:00,780 - INFO - ============================================================
+2025-12-04 15:32:00,780 - INFO - 
+============================================================
+2025-12-04 15:32:00,780 - INFO - 开始处理: 苍鹭
+2025-12-04 15:32:00,780 - INFO - 搜索关键词: grey heron, heron
+2025-12-04 15:32:00,780 - INFO - 目标: Unsplash 75张 + Pexels 75张 = 150张
+2025-12-04 15:32:00,780 - INFO - ============================================================
+2025-12-04 15:32:00,780 - INFO - 苍鹭 已有 150 张图片，跳过
+2025-12-04 15:32:00,780 - INFO - 
+============================================================
+2025-12-04 15:32:00,780 - INFO - 开始处理: 朱颈斑鸠
+2025-12-04 15:32:00,780 - INFO - 搜索关键词: spotted dove, dove
+2025-12-04 15:32:00,780 - INFO - 目标: Unsplash 75张 + Pexels 75张 = 150张
+2025-12-04 15:32:00,780 - INFO - ============================================================
+2025-12-04 15:32:00,781 - INFO - 朱颈斑鸠 已有 150 张图片，跳过
+2025-12-04 15:32:00,781 - INFO - 
+============================================================
+2025-12-04 15:32:00,781 - INFO - 开始处理: 白头鹎
+2025-12-04 15:32:00,781 - INFO - 搜索关键词: chinese bulbul, light-vented bulbul, white-headed bird
+2025-12-04 15:32:00,781 - INFO - 目标: Unsplash 75张 + Pexels 75张 = 150张
+2025-12-04 15:32:00,781 - INFO - ============================================================
+2025-12-04 15:32:00,781 - INFO - 当前已有 41 张，还需 109 张
+2025-12-04 15:32:00,781 - INFO - 开始从Unsplash下载 白头鹎
+2025-12-04 15:32:00,781 - INFO - 搜索关键词: chinese bulbul, light-vented bulbul, white-headed bird
+2025-12-04 15:32:01,180 - INFO - Unsplash API剩余请求次数: 47
+2025-12-04 15:32:01,181 - INFO - 找到 30 张图片（共 142 张）
+2025-12-04 15:32:01,953 - INFO - 已保存: 白头鹎_unsplash_001_20251204_153201.jpg (921.0KB) - chinese bulbul
+2025-12-04 15:32:03,441 - INFO - 已保存: 白头鹎_unsplash_002_20251204_153202.jpg (924.6KB) - chinese bulbul
+2025-12-04 15:32:04,958 - INFO - 已保存: 白头鹎_unsplash_003_20251204_153204.jpg (757.3KB) - chinese bulbul
+2025-12-04 15:32:06,481 - INFO - 已保存: 白头鹎_unsplash_004_20251204_153205.jpg (745.7KB) - chinese bulbul
+2025-12-04 15:32:07,990 - INFO - 已保存: 白头鹎_unsplash_005_20251204_153207.jpg (933.4KB) - chinese bulbul
+2025-12-04 15:32:09,578 - INFO - 已保存: 白头鹎_unsplash_006_20251204_153208.jpg (1145.1KB) - chinese bulbul
+2025-12-04 15:32:11,130 - INFO - 已保存: 白头鹎_unsplash_007_20251204_153210.jpg (934.3KB) - chinese bulbul
+2025-12-04 15:32:12,650 - INFO - 已保存: 白头鹎_unsplash_008_20251204_153211.jpg (942.2KB) - chinese bulbul
+2025-12-04 15:32:13,452 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:14,155 - INFO - 已保存: 白头鹎_unsplash_009_20251204_153213.jpg (805.3KB) - chinese bulbul
+2025-12-04 15:32:14,957 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:15,635 - INFO - 已保存: 白头鹎_unsplash_010_20251204_153214.jpg (636.9KB) - chinese bulbul
+2025-12-04 15:32:16,436 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:17,214 - INFO - 已保存: 白头鹎_unsplash_011_20251204_153216.jpg (2793.2KB) - chinese bulbul
+2025-12-04 15:32:18,016 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:18,751 - INFO - 已保存: 白头鹎_unsplash_012_20251204_153218.jpg (1819.2KB) - chinese bulbul
+2025-12-04 15:32:19,552 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:20,502 - INFO - 已保存: 白头鹎_unsplash_013_20251204_153219.jpg (4548.7KB) - chinese bulbul
+2025-12-04 15:32:21,303 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:22,105 - INFO - 已保存: 白头鹎_unsplash_014_20251204_153221.jpg (1902.0KB) - chinese bulbul
+2025-12-04 15:32:23,791 - INFO - 已保存: 白头鹎_unsplash_015_20251204_153222.jpg (4435.8KB) - chinese bulbul
+2025-12-04 15:32:24,593 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:25,426 - INFO - 已保存: 白头鹎_unsplash_016_20251204_153224.jpg (3087.9KB) - chinese bulbul
+2025-12-04 15:32:26,228 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:27,067 - INFO - 已保存: 白头鹎_unsplash_017_20251204_153226.jpg (3115.9KB) - chinese bulbul
+2025-12-04 15:32:27,876 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:28,748 - INFO - 已保存: 白头鹎_unsplash_018_20251204_153227.jpg (1921.1KB) - chinese bulbul
+2025-12-04 15:32:30,345 - INFO - 已保存: 白头鹎_unsplash_019_20251204_153229.jpg (1337.7KB) - chinese bulbul
+2025-12-04 15:32:31,147 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:32,145 - INFO - 已保存: 白头鹎_unsplash_020_20251204_153231.jpg (5454.9KB) - chinese bulbul
+2025-12-04 15:32:32,947 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:33,757 - INFO - 已保存: 白头鹎_unsplash_021_20251204_153232.jpg (1645.7KB) - chinese bulbul
+2025-12-04 15:32:34,559 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:35,321 - INFO - 已保存: 白头鹎_unsplash_022_20251204_153234.jpg (1075.5KB) - chinese bulbul
+2025-12-04 15:32:36,123 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:36,800 - INFO - 已保存: 白头鹎_unsplash_023_20251204_153236.jpg (750.1KB) - chinese bulbul
+2025-12-04 15:32:37,601 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:38,457 - INFO - 已保存: 白头鹎_unsplash_024_20251204_153237.jpg (3586.1KB) - chinese bulbul
+2025-12-04 15:32:39,952 - INFO - 已保存: 白头鹎_unsplash_025_20251204_153239.jpg (1142.1KB) - chinese bulbul
+2025-12-04 15:32:40,753 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:41,698 - INFO - 已保存: 白头鹎_unsplash_026_20251204_153240.jpg (4617.7KB) - chinese bulbul
+2025-12-04 15:32:42,501 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:43,329 - INFO - 已保存: 白头鹎_unsplash_027_20251204_153242.jpg (1839.7KB) - chinese bulbul
+2025-12-04 15:32:44,932 - INFO - 已保存: 白头鹎_unsplash_028_20251204_153244.jpg (2020.4KB) - chinese bulbul
+2025-12-04 15:32:45,734 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:46,709 - INFO - 已保存: 白头鹎_unsplash_029_20251204_153245.jpg (3797.0KB) - chinese bulbul
+2025-12-04 15:32:47,511 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:32:48,381 - INFO - 已保存: 白头鹎_unsplash_030_20251204_153247.jpg (2165.2KB) - chinese bulbul
+2025-12-04 15:32:52,399 - INFO - Unsplash API剩余请求次数: 49
+2025-12-04 15:32:52,402 - INFO - 找到 30 张图片（共 1984 张）
+2025-12-04 15:32:54,776 - INFO - 已保存: 白头鹎_unsplash_031_20251204_153252.jpg (3231.1KB) - light-vented bulbul
+2025-12-04 15:32:57,936 - INFO - 已保存: 白头鹎_unsplash_032_20251204_153255.jpg (5370.9KB) - light-vented bulbul
+2025-12-04 15:32:58,738 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:00,461 - INFO - 已保存: 白头鹎_unsplash_033_20251204_153258.jpg (3871.5KB) - light-vented bulbul
+2025-12-04 15:33:02,982 - INFO - 已保存: 白头鹎_unsplash_034_20251204_153301.jpg (913.5KB) - light-vented bulbul
+2025-12-04 15:33:03,784 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:04,846 - INFO - 已保存: 白头鹎_unsplash_035_20251204_153303.jpg (1585.6KB) - light-vented bulbul
+2025-12-04 15:33:06,480 - INFO - 已保存: 白头鹎_unsplash_036_20251204_153305.jpg (991.8KB) - light-vented bulbul
+2025-12-04 15:33:07,282 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:08,708 - INFO - 已保存: 白头鹎_unsplash_037_20251204_153307.jpg (949.0KB) - light-vented bulbul
+2025-12-04 15:33:09,510 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:10,571 - INFO - 已保存: 白头鹎_unsplash_038_20251204_153309.jpg (1976.3KB) - light-vented bulbul
+2025-12-04 15:33:13,377 - INFO - 已保存: 白头鹎_unsplash_039_20251204_153311.jpg (4181.7KB) - light-vented bulbul
+2025-12-04 15:33:14,179 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:16,765 - INFO - 已保存: 白头鹎_unsplash_040_20251204_153314.jpg (769.5KB) - light-vented bulbul
+2025-12-04 15:33:17,567 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:18,433 - INFO - 已保存: 白头鹎_unsplash_041_20251204_153317.jpg (624.9KB) - light-vented bulbul
+2025-12-04 15:33:19,235 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:19,986 - INFO - 已保存: 白头鹎_unsplash_042_20251204_153319.jpg (340.1KB) - light-vented bulbul
+2025-12-04 15:33:20,788 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:22,362 - INFO - 已保存: 白头鹎_unsplash_043_20251204_153320.jpg (2529.6KB) - light-vented bulbul
+2025-12-04 15:33:23,164 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:25,410 - INFO - 已保存: 白头鹎_unsplash_044_20251204_153323.jpg (3229.2KB) - light-vented bulbul
+2025-12-04 15:33:26,214 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:27,020 - INFO - 已保存: 白头鹎_unsplash_045_20251204_153326.jpg (300.2KB) - light-vented bulbul
+2025-12-04 15:33:27,827 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:28,751 - INFO - 已保存: 白头鹎_unsplash_046_20251204_153327.jpg (773.5KB) - light-vented bulbul
+2025-12-04 15:33:31,237 - INFO - 已保存: 白头鹎_unsplash_047_20251204_153329.jpg (1034.4KB) - light-vented bulbul
+2025-12-04 15:33:32,039 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:33,850 - INFO - 已保存: 白头鹎_unsplash_048_20251204_153332.jpg (1029.4KB) - light-vented bulbul
+2025-12-04 15:33:35,193 - INFO - 已保存: 白头鹎_unsplash_049_20251204_153334.jpg (150.6KB) - light-vented bulbul
+2025-12-04 15:33:35,994 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:37,852 - INFO - 已保存: 白头鹎_unsplash_050_20251204_153335.jpg (1603.8KB) - light-vented bulbul
+2025-12-04 15:33:39,602 - INFO - 已保存: 白头鹎_unsplash_051_20251204_153338.jpg (1118.4KB) - light-vented bulbul
+2025-12-04 15:33:41,346 - INFO - 已保存: 白头鹎_unsplash_052_20251204_153340.jpg (3189.0KB) - light-vented bulbul
+2025-12-04 15:33:42,148 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:43,580 - INFO - 已保存: 白头鹎_unsplash_053_20251204_153342.jpg (1149.5KB) - light-vented bulbul
+2025-12-04 15:33:44,382 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:48,210 - INFO - 已保存: 白头鹎_unsplash_054_20251204_153344.jpg (6377.1KB) - light-vented bulbul
+2025-12-04 15:33:49,011 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:49,924 - INFO - 已保存: 白头鹎_unsplash_055_20251204_153349.jpg (1766.2KB) - light-vented bulbul
+2025-12-04 15:33:51,735 - INFO - 已保存: 白头鹎_unsplash_056_20251204_153350.jpg (640.5KB) - light-vented bulbul
+2025-12-04 15:33:52,537 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:53,910 - INFO - 已保存: 白头鹎_unsplash_057_20251204_153352.jpg (2528.5KB) - light-vented bulbul
+2025-12-04 15:33:54,712 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:56,428 - INFO - 已保存: 白头鹎_unsplash_058_20251204_153354.jpg (2663.7KB) - light-vented bulbul
+2025-12-04 15:33:57,231 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:58,166 - INFO - 已保存: 白头鹎_unsplash_059_20251204_153357.jpg (1033.2KB) - light-vented bulbul
+2025-12-04 15:33:58,968 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:33:59,735 - INFO - 已保存: 白头鹎_unsplash_060_20251204_153358.jpg (1638.2KB) - light-vented bulbul
+2025-12-04 15:34:03,968 - INFO - Unsplash API剩余请求次数: 48
+2025-12-04 15:34:03,970 - INFO - 找到 30 张图片（共 4078 张）
+2025-12-04 15:34:05,642 - INFO - 已保存: 白头鹎_unsplash_061_20251204_153403.jpg (2813.8KB) - white-headed bird
+2025-12-04 15:34:06,444 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:08,758 - INFO - 已保存: 白头鹎_unsplash_062_20251204_153406.jpg (4836.7KB) - white-headed bird
+2025-12-04 15:34:09,560 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:10,523 - INFO - 已保存: 白头鹎_unsplash_063_20251204_153409.jpg (5419.5KB) - white-headed bird
+2025-12-04 15:34:11,325 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:12,806 - INFO - 已保存: 白头鹎_unsplash_064_20251204_153411.jpg (2731.2KB) - white-headed bird
+2025-12-04 15:34:13,608 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:15,045 - INFO - 已保存: 白头鹎_unsplash_065_20251204_153413.jpg (977.4KB) - white-headed bird
+2025-12-04 15:34:15,847 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:17,149 - INFO - 已保存: 白头鹎_unsplash_066_20251204_153415.jpg (509.6KB) - white-headed bird
+2025-12-04 15:34:19,474 - INFO - 已保存: 白头鹎_unsplash_067_20251204_153417.jpg (1016.5KB) - white-headed bird
+2025-12-04 15:34:20,276 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:21,554 - INFO - 已保存: 白头鹎_unsplash_068_20251204_153420.jpg (1467.7KB) - white-headed bird
+2025-12-04 15:34:23,743 - INFO - 已保存: 白头鹎_unsplash_069_20251204_153422.jpg (1349.5KB) - white-headed bird
+2025-12-04 15:34:26,427 - INFO - 已保存: 白头鹎_unsplash_070_20251204_153424.jpg (2400.9KB) - white-headed bird
+2025-12-04 15:34:27,229 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:28,850 - INFO - 已保存: 白头鹎_unsplash_071_20251204_153427.jpg (1205.0KB) - white-headed bird
+2025-12-04 15:34:29,652 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:31,244 - INFO - 已保存: 白头鹎_unsplash_072_20251204_153429.jpg (1388.3KB) - white-headed bird
+2025-12-04 15:34:32,046 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:33,813 - INFO - 已保存: 白头鹎_unsplash_073_20251204_153432.jpg (2505.0KB) - white-headed bird
+2025-12-04 15:34:34,615 - ERROR - 检查图片相关性失败: 'NoneType' object has no attribute 'lower'
+2025-12-04 15:34:37,576 - INFO - 已保存: 白头鹎_unsplash_074_20251204_153434.jpg (7123.7KB) - white-headed bird
+2025-12-04 15:34:40,544 - INFO - 已保存: 白头鹎_unsplash_075_20251204_153438.jpg (2444.1KB) - white-headed bird
+2025-12-04 15:34:43,346 - INFO - 从Unsplash下载完成 白头鹎: 75/75 张
+2025-12-04 15:34:43,347 - INFO - 开始从Pexels下载 白头鹎
+2025-12-04 15:34:43,348 - INFO - 搜索关键词: chinese bulbul, light-vented bulbul, white-headed bird
+2025-12-04 15:34:44,063 - INFO - 找到 80 张图片（共 7476 张）
+2025-12-04 15:34:44,963 - INFO - 已保存: 白头鹎_pexels_001_20251204_153444.jpg (2103.0KB) - chinese bulbul
+2025-12-04 15:34:46,447 - INFO - 已保存: 白头鹎_pexels_002_20251204_153445.jpg (398.3KB) - chinese bulbul
+2025-12-04 15:34:47,971 - INFO - 已保存: 白头鹎_pexels_003_20251204_153447.jpg (755.3KB) - chinese bulbul
+2025-12-04 15:34:49,564 - INFO - 已保存: 白头鹎_pexels_004_20251204_153448.jpg (2546.1KB) - chinese bulbul
+2025-12-04 15:34:51,069 - INFO - 已保存: 白头鹎_pexels_005_20251204_153450.jpg (491.6KB) - chinese bulbul
+2025-12-04 15:34:52,751 - INFO - 已保存: 白头鹎_pexels_006_20251204_153451.jpg (4520.5KB) - chinese bulbul
+2025-12-04 15:34:55,532 - INFO - 已保存: 白头鹎_pexels_007_20251204_153453.jpg (3778.7KB) - chinese bulbul
+2025-12-04 15:34:57,177 - INFO - 已保存: 白头鹎_pexels_008_20251204_153456.jpg (2300.8KB) - chinese bulbul
+2025-12-04 15:34:58,966 - INFO - 已保存: 白头鹎_pexels_009_20251204_153457.jpg (5021.0KB) - chinese bulbul
+2025-12-04 15:35:00,638 - INFO - 已保存: 白头鹎_pexels_010_20251204_153459.jpg (3737.8KB) - chinese bulbul
+2025-12-04 15:35:02,154 - INFO - 已保存: 白头鹎_pexels_011_20251204_153501.jpg (764.7KB) - chinese bulbul
+2025-12-04 15:35:03,749 - INFO - 已保存: 白头鹎_pexels_012_20251204_153502.jpg (1699.4KB) - chinese bulbul
+2025-12-04 15:35:05,362 - INFO - 已保存: 白头鹎_pexels_013_20251204_153504.jpg (2157.7KB) - chinese bulbul
+2025-12-04 15:35:06,945 - INFO - 已保存: 白头鹎_pexels_014_20251204_153506.jpg (1223.2KB) - chinese bulbul
+2025-12-04 15:35:08,677 - INFO - 已保存: 白头鹎_pexels_015_20251204_153507.jpg (5074.3KB) - chinese bulbul
+2025-12-04 15:35:10,267 - INFO - 已保存: 白头鹎_pexels_016_20251204_153509.jpg (1553.9KB) - chinese bulbul
